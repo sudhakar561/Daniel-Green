@@ -448,3 +448,36 @@ hr.footer-hr {
 .footer-bottom ul li img {
     max-width: 25px;
 }
+
+
+/* Responsive CSS */
+@media (max-width: 991px) {
+a.navbar-brand img {
+    width: 50%;
+}
+.hero-cont .container h1, .hero-cont .container p {
+    max-width: 100%;
+}
+.hero-section > img {
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+.card-cart-logo img {
+    max-width: 10%;
+}
+section.quto-sec {
+    display: flex;
+    flex-direction: column;
+}
+.cont-quto-box {
+    width: auto;
+    height: auto;
+    gap: 40px;
+    padding: 50px;
+}
+.footer-logo img {
+    width: 50%;
+}
+}
