@@ -481,13 +481,12 @@ section.quto-sec {
     width: 50%;
 }
 button.navbar-toggler {
-    max-width: 30px;
+    max-width: 40px;
     padding: 5px;
     font-size: 12px;
     outline: none !important;
 }
 .navbar-toggler-icon {
-    max-width: 10px;
-    height: 1.5em;
+    max-width: 12px;
 }
 }
