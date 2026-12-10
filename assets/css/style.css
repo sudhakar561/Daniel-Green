@@ -473,8 +473,8 @@ section.quto-sec {
 }
 .cont-quto-box {
     width: auto;
-    height: auto;
-    gap: 40px;
+    height: 350px;
+    gap: 20px;
     padding: 50px;
 }
 .footer-logo img {
@@ -486,12 +486,25 @@ button.navbar-toggler {
     font-size: 12px;
     outline: none !important;
 }
-.navbar-toggler-icon {
-    max-width: 12px;
-}
 .navbar-toggler:focus {
     text-decoration: none;
-    outline: 0;
+    outline: 0 !important;
     box-shadow: none !important;
+}
+.cont-quto-box h3 {
+    padding: 7px;
+    font-size: 8px;
+}
+.cont-quto-box h2 {
+    font-size: 15px;
+}
+.quto-logo-sing img {
+    width: 45%;
+}
+.small-pic {
+    width: 50%;
+}
+.small-pic img {
+    border-radius: 99px;
 }
 }
