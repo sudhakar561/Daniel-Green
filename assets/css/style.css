@@ -451,7 +451,7 @@ hr.footer-hr {
 
 
 /* Responsive CSS */
-@media (max-width: 991px) {
+@media (max-width: 1024px) {
 a.navbar-brand img {
     width: 50%;
 }
@@ -481,9 +481,13 @@ section.quto-sec {
     width: 50%;
 }
 button.navbar-toggler {
-    width: 30px;
+    max-width: 30px;
     padding: 5px;
     font-size: 12px;
     outline: none !important;
+}
+.navbar-toggler-icon {
+    max-width: 10px;
+    height: 1.5em;
 }
 }
