@@ -507,4 +507,7 @@ button.navbar-toggler {
 .small-pic img {
     border-radius: 99px;
 }
+.top_com_cont {
+    width: 100%;
+}
 }
