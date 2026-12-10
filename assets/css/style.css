@@ -1,0 +1,450 @@
+/* Global Body Font */
+body {
+    font-family: 'Sofia', sans-serif;
+    font-weight: 500;
+}
+
+/* All Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Krona One', sans-serif;
+    font-weight: 400;
+}
+
+/* Buttons */
+button,
+.btn {
+    font-family: 'Sofia', sans-serif;
+}
+
+/* Form Elements */
+input,
+textarea,
+select {
+    font-family: 'Sofia', sans-serif;
+}
+/* header css */
+header.daniel-header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    background: #e3e0d1;
+}
+a.navbar-brand img {
+    width: 65%;
+}
+/* hero css */
+.hero-section {
+    position: relative;
+    width: 100%;
+}
+.hero-section > img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.hero-cont {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    z-index: 2;
+    width: 100%;
+}
+.hero-cont .container {
+    width: 100%;
+    margin: 0 auto;
+    text-align: left;
+}
+.hero-cont .container h1,
+.hero-cont .container p {
+    max-width: 54%;
+    color: #fff;
+}
+.hero-section:after {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    background: #00000054;
+}
+a.danile-bg-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #decb65;
+    color: #000;
+    padding: 10px 30px;
+    border: 2px solid #decb65;
+    border-radius: 999px;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: clamp(14px, 1.1vw, 16px);
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 15px rgba(222, 203, 101, 0.2);
+}
+a.danile-bg-btn:hover {
+    background: #000;
+    color: #decb65;
+    border-color: #000;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+}
+a.danile-bg-btn:active {
+    transform: translateY(-1px) scale(0.97);
+}
+a.danile-bg-btn:focus-visible {
+    outline: 3px solid #decb65;
+    outline-offset: 4px;
+}
+button.head-daniel-btn {
+    background: #e3e0d1;
+    color: #000;
+    padding: 10px 30px;
+    border: 2px solid #decb65;
+    border-radius: 10px;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: clamp(14px, 1.1vw, 16px);
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: all 0.35s ease;
+}
+button.head-daniel-btn:hover {
+    background: #000;
+    color: #decb65;
+}
+form.left-searchform input {
+    width: 45%;
+    outline: none;
+}
+/* About Section CSS */
+button.common-bg-tag-btn img {
+    max-width: 30px;
+    margin-right: 10px;
+}
+button.common-bg-tag-btn {
+    text-align: left;
+    padding: 0px;
+    background: none;
+    border: 0;
+    font-family: 'Krona One';
+    font-size: 15px;
+}
+mark.daniel-mark {
+    background: linear-gradient(transparent 58%, rgb(222 203 95) 0);
+    color: inherit;
+    padding: 0 2px;
+    font-weight: 600;
+}
+
+/* About Section CSS */
+section.daniel-about-section {
+    background: #f2eeeb;
+    padding: 90px 0px;
+}
+.card-ex-box {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #dacb72;
+}
+.card-cart-para p {
+    margin: 0px;
+    color: #646464;
+}
+.card-cart-para h3 {
+    font-size: clamp(14px, 1.05vw, 15px);
+}
+.conter-card {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #decb65;
+    padding: 10px;
+    border-radius: 15px;
+}
+.conter-card h6 {
+    font-size: 12px;
+    margin: 0px;
+}
+.conter-card h2 {
+    font-size: 30px;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Quto Section css */
+section.quto-sec {
+    background: #f3e8d9;
+    padding: 90px 0px;
+    display: flex;
+    gap:calc(20px);
+    align-items: center;
+}
+.cont-quto-box {
+    background: #f7eee2;
+    border-radius: 50%;
+    width: 700px;
+    height: 700px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 80px;
+    padding: 45px;
+    border: 1px solid #d1886a;
+}
+.cont-quto-box h3 {
+    background: #fff;
+    padding: 10px;
+    font-size: 12px;
+    border-radius: 10px;
+}
+/* Book Feature Section CSS */
+section.feature-book-sec {
+    background: #f2eeeb;
+    padding: 90px 0px;
+}
+.top_com_cont {
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+}
+.top_com_cont h2 {
+    margin: 25px 0px;
+}
+
+/* Why Choose Section CSS */
+section.why-choose-sec {
+    width: 100%;
+    position: relative;
+    padding: 90px 0px 0px 0px;
+    overflow: hidden;
+}
+.why-gallery {
+    width: 100%;
+    margin: 50px 0px 0px 0px;
+}
+.bottom-cont-why {
+    width: 100%;
+    background: #decb70;
+    padding: 60px 0px;
+}
+.why-card {
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #b3b3b3;
+}
+.why-card h3 {
+    font-size: clamp(12px, 1.2vw, 15px);
+    display: flex;
+    gap: 5px;
+}
+.why-card p {
+    margin: 0px;
+    padding: 0px;
+}
+.why-card h3 img {
+    max-width: 25px;
+    margin-right: 5px;
+}
+.rea-book-more {
+    background: #f7eee2;
+    padding: 20px;
+    margin-top: 30px;
+    border-left: 3px solid #d1886a;
+}
+/* Event Section CSS */
+.full-big-event {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.full-big-event:before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 56%;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 0.85) 30%,
+        rgba(0, 0, 0, 0.45) 65%,
+        rgba(0, 0, 0, 0) 100%
+    );
+}
+.full-big-event h3 {
+    font-size: clamp(20px, 3vw, 35px);
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+}
+.book-video {
+    width: 100%;
+    overflow: hidden;
+    margin: 60px 0px 50px 0px;
+}
+section.evnt-attent-sec {
+    width: 100%;
+    overflow: hidden;
+    background: #000000;
+    padding-bottom: 90px;
+}
+/* CTA Section CSS */
+section.cta-sec {
+    background: #f5ebe6;
+    padding: 90px 0px;
+}
+.cta-pic {
+    text-align: end;
+}
+button.danile-bg-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #decb65;
+    color: #000;
+    padding: 10px 30px;
+    border: 2px solid #decb65;
+    border-radius: 10px;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: clamp(14px, 1.1vw, 16px);
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 15px rgba(222, 203, 101, 0.2);
+}
+button.danile-bg-btn:hover {
+    background: #000;
+    color: #decb65;
+    border-color: #000;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+}
+.col-auto input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #decb65;
+    outline: none;
+}
+/* Testimonial Section CSS */
+section.testimonila-sec {
+    background: #f3e8d9;
+    padding: 90px 0px;
+}
+.testi-card {
+    width: 100%;
+    position: relative;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #f8ddc3;
+}
+.test-avdetails {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.testi-avatar {
+    max-width: 15%;
+}
+.testi-details {
+    width: 85%;
+    position: relative;
+}
+.testi-details h5 {
+    font-size: clamp(13px, 1.2vw, 15px);
+}
+.testi-details p {
+   padding: 0px;
+   margin: 0px;
+}
+hr.testi-hr {
+    margin: 30px 0px;
+}
+.carousel-indicators.daniel-indicator {
+    position: relative;
+    margin-top: 30px;
+}
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    background-color: #decb67;
+    border-radius: 50%;
+}
+/* Footer CSS  */
+footer.footer-sec {
+    background: #000000;
+    padding: 70px 0px 20px 0px;
+}
+.footer-logo {
+    width: 100%;
+    text-align: center;
+}
+.footer-logo img {
+    filter: brightness(0.5) invert(1);
+    width: 20%;
+}
+.footer-menu {
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+.footer-menu ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0px;
+    padding: 0px;
+}
+.footer-menu ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Krona One';
+    font-size: 10px;
+}
+hr.footer-hr {
+    color: #f3e8d9;
+}
+.footer-bottom p {
+    color: #e5e4dd;
+}
+.footer-bottom p a{
+    color: #decb65;
+}
+.footer-bottom ul {
+    padding: 0px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.footer-bottom ul li img {
+    max-width: 25px;
+}
