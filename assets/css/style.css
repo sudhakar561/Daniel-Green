@@ -449,6 +449,15 @@ hr.footer-hr {
     max-width: 25px;
 }
 
+/* About Me Page CSS */
+section.about-hero-sec {
+    background: #f3e8d9;
+    padding: 60px 0px;
+}
+/* .about-cont-hero-pic {
+    width: 100%;
+    padding: 50px;
+} */
 
 /* Responsive CSS */
 @media (max-width: 1024px) {
